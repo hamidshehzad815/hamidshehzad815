@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0221,50:7b2ff7,100:00fff0&text=HAMID%20SHEHZAD&fontColor=00fff0&fontSize=52&fontAlignY=38&desc=%5B%20PLAYER%20ONE%20%5D%20Backend%20%26%20Full-Stack%20%7C%20AI%20Enthusiast&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
-
+<img src="assets/banner.svg" width="100%" alt="Hamid Shehzad banner" />
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=620&lines=%3E+Loading+player+profile...;%3E+Class%3A+MERN+Stack+Developer;%3E+Side+quest%3A+AI+%2F+ML;%3E+Status%3A+OPEN+TO+WORK+%F0%9F%9F%A2" alt="Typing SVG" /></a>
 </p>
