@@ -66,7 +66,7 @@ I'm a full-stack developer who specializes in Node.js and the MERN stack. I buil
   <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=hamidshehzad815&hide_border=true&layout=compact&bg_color=0d0221&title_color=00fff0&text_color=c9d1d9" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hamidshehzad815&hide_border=true&background=0d0221&ring=ff00e5&fire=ff9900&currStreakLabel=39ff14&sideLabels=00fff0&currStreakNum=ffffff&sideNums=ffffff&dates=c9d1d9" />
+  <img src="https://streak-stats.demolab.com/?user=hamidshehzad815&hide_border=true&background=0d0221&ring=ff00e5&fire=ff9900&currStreakLabel=39ff14&sideLabels=00fff0&currStreakNum=ffffff&sideNums=ffffff&dates=c9d1d9&v=2" />
 </p>
 
 ---
